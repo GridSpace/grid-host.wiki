@@ -7,3 +7,7 @@ first boot as root on new image:
 ```apt -y update && apt -y dist-upgrade && apt -y install g++ automake vim git fswebcam nginx && dpkg-reconfigure tzdata && vim /etc/hostname && vim /etc/hosts && vim /etc/rc.local && passwd pi```
 
 * enable raspi cam under advanced
+
+example cam monitor
+
+```fswebcam -q -d /dev/video0 -i 0 -S 10 -r 1280x720 --jpeg 30 --loop 1 --exec 'cp /var/www/html/camera.jpg.tmp /var/www/html/camera.jpg' -b /var/www/html/camera.jpg.tmp```

@@ -4,7 +4,7 @@ creating a disk image on a mac:
 
 first boot as root on new image:
 
-```apt -y update && apt -y dist-upgrade && apt -y install g++ automake vim git fswebcam nginx && dpkg-reconfigure tzdata && vim /etc/hostname && vim /etc/hosts && vim /etc/rc.local && passwd pi```
+```apt -y update && apt -y dist-upgrade && apt -y install g++ automake vim git fswebcam nginx && dpkg-reconfigure tzdata && vim /etc/hostname && vim /etc/hosts && vim /etc/rc.local && passwd pi && raspi-config```
 
 * enable raspi cam under advanced
 

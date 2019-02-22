@@ -9,7 +9,7 @@ first boot as root on new image:
 * enable raspi cam under ```interface options```
 * add cam monitoring to /etc/rc.local
 
-using raspberry cam
+using raspberry cam (change --rot for your camera setup)
 
 ```nohup raspistill -w 1600 -h 1200 -q 20 -n -o /tmp/camera.jpg -l /var/www/html/camera.jpg -tl 1000 -t 10000000 -ss 40000 -rot 270 > /tmp/camera.log 2>&1 &```
 

@@ -1,4 +1,4 @@
-creating a disk image on a mac:
+write SD from a disk image on mac. use ```diskutil list``` to find the appropriate value for "DISK".
 
 ```export DISK=disk2; diskutil umountDisk /dev/${DISK} && sudo dd if=~/Downloads/2018-11-13-raspbian-stretch-lite.img of=/dev/r${DISK} bs=1m && sync && sleep 5 && scp {$USER}@${HOST}:/etc/wpa_supplicant/wpa_supplicant.conf /Volumes/boot/ && touch /Volumes/boot/ssh```
 

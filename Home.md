@@ -11,8 +11,17 @@ first boot as root on new image:
 
 using raspberry cam (change --rot for your camera setup)
 
-```nohup raspistill -w 1600 -h 1200 -q 20 -n -o /tmp/camera.jpg -l /var/www/html/camera.jpg -tl 1000 -t 10000000 -ss 40000 -rot 270 > /tmp/camera.log 2>&1 &```
+```nohup nice -n 19 raspistill -w 1600 -h 1200 -q 20 -n -o /tmp/camera.jpg -l /var/www/html/camera.jpg -tl 1000 -t 10000000 -ss 40000 -rot 270 > /tmp/camera.log 2>&1 &```
 
 using usb webcam
 
 ```nohup fswebcam -q -d /dev/video0 -i 0 -S 10 -r 1280x720 --jpeg 30 --loop 1 --exec 'cp /var/www/html/camera.jpg.tmp /var/www/html/camera.jpg' -b /var/www/html/camera.jpg.tmp > /tmp/camera.log 2>&1 &```
+
+prevent pi zero w lockups w/ raspistill:
+
+* nice the process at start (noted above)
+* add these lines to ```/boot/config.txt```
+```# fix camera lockups
+over_voltage=6
+force_turbo=1
+```

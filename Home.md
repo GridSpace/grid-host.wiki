@@ -25,3 +25,11 @@ prevent pi zero w lockups w/ raspistill:
 over_voltage=6
 force_turbo=1
 ```
+
+discover wifi networks:
+
+```iwlist scan```
+
+```iwconfig```
+
+https://help.ubuntu.com/community/WifiDocs/Scan_for_Wireless_Network

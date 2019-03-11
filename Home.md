@@ -4,7 +4,7 @@ write SD from a disk image on mac. use ```diskutil list``` to find the appropria
 
 first boot as root on new image:
 
-```apt -y update && apt -y dist-upgrade && apt -y install g++ automake vim git fswebcam nginx && dpkg-reconfigure tzdata && vim /etc/hostname && vim /etc/hosts && vim /etc/rc.local && passwd pi && raspi-config```
+```apt -y update && apt -y dist-upgrade && apt -y install g++ automake vim git fswebcam nginx avrdude && dpkg-reconfigure tzdata && vim /etc/hostname && vim /etc/hosts && vim /etc/rc.local && passwd pi && raspi-config```
 
 * enable raspi cam under ```interface options```
 * add cam monitoring to /etc/rc.local
